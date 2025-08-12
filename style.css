@@ -1,0 +1,51 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    width: 1200px;
+    margin: 0 auto;
+}
+.header{
+    background-color:#0890ff ;
+    background-image: linear-gradient(to bottom, red, blue, green);
+}
+.menu{
+    list-style: none;
+    margin: 0;
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.link{
+    background-color: yellow;
+    padding: 15px;
+    display: block;
+    border-radius: 5px;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    
+}
+.gallery{
+    background: beige;
+    background-image: linear-gradient(to bottom, blueviolet, pink, green);
+}
+.gallery-list{
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 40px;
+    justify-content: space-around;
+}
+.gallery-item{
+    height: 250px;
+    width: 350px;
+    margin-bottom: 40px;
+}
+.link:hover{
+    background-color: aqua;
+    color: blueviolet;
+    font-size: 50px;
+    box-shadow: 10px 5px 8px 10px black;
+}
